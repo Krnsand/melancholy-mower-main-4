@@ -40,7 +40,7 @@ async function createElevenLabsAgent(
             voice_id: voiceId,
           },
         },
-        name: `Melancholy Mower - ${name}`,
+        name: `Bloom - ${name}`,
       }),
     }
   );

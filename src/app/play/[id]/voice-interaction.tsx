@@ -300,7 +300,7 @@ export function VoiceInteraction({ settings }: VoiceInteractionProps) {
   return (
     <div className="bg-white rounded-lg shadow-xl p-8 max-w-md w-full mx-auto">
       <div className="text-center">
-        <h2 className="text-2xl font-bold mb-2">Melancholy Mower</h2>
+        <h2 className="text-2xl font-bold mb-2">Bloom</h2>
         <p className="text-gray-600 mb-6">{settings.name}</p>
 
         {error && (
